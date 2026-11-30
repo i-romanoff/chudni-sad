@@ -1237,17 +1237,17 @@ window.CATALOG = {
       "id": "grusha-nevelichka-dyuymovochka-2026090914474",
       "name": "Груша 'Дюймовочка' (Невеличка)",
       "category": "Плодовые деревья и кустарники",
-      "priceMin": 140000,
-      "priceMax": 140000,
-      "oldPriceMin": 175000,
-      "oldPriceMax": 175000,
+      "priceMin": 112000,
+      "priceMax": 112000,
+      "oldPriceMin": 140000,
+      "oldPriceMax": 140000,
       "salePercent": 20,
       "variants": [
         {
           "label": "4-8 л",
-          "price": 140000,
+          "price": 112000,
           "qty": 11,
-          "oldPrice": 175000
+          "oldPrice": 140000
         }
       ],
       "status": "В наличии",
@@ -1346,7 +1346,7 @@ window.CATALOG = {
           "alt": "Груша 'Дюймовочка' (Невеличка)"
         }
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "grusha-481-barguzin-20261007232211966",
@@ -1692,7 +1692,7 @@ window.CATALOG = {
           "alt": "Миндаль трёхлопастный (Луизиания трёхлопастная) 'Сакура'"
         }
       ],
-      "featured": false
+      "featured": true
     },
     {
       "id": "puzyreplodnik-ledi-in-red-20261007234829985",
@@ -3758,7 +3758,7 @@ window.CATALOG = {
           "alt": "Герань крупнокорневищная Беванс Вариети (Bevans Variety)"
         }
       ],
-      "featured": false
+      "featured": true
     },
     {
       "id": "gortenziya-metelchataya-litllaym-20261127183837685",
@@ -6988,11 +6988,11 @@ window.CATALOG = {
       },
       "photos": [
         {
-          "file": "p1374-0632225840.jpg",
+          "file": "p1374-0632221933.jpg",
           "alt": "Пион межвидовой гибрид 'Генри Бокстос'"
         },
         {
-          "file": "p1374-0632221933.jpg",
+          "file": "p1374-0632225840.jpg",
           "alt": "Пион межвидовой гибрид 'Генри Бокстос'"
         },
         {
@@ -7004,7 +7004,7 @@ window.CATALOG = {
           "alt": "Пион межвидовой гибрид 'Генри Бокстос'"
         }
       ],
-      "featured": false
+      "featured": true
     },
     {
       "id": "pion-mezhvidovoy-gibrid-paeonia-hybrid-coral-charm-oks-2-3-20261008010228673",
