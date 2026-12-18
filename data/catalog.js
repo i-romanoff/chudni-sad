@@ -10011,5 +10011,5 @@ window.CATALOG = {
       "featured": false
     }
   ],
-  "generatedAt": "2026-12-09"
+  "generatedAt": "2026-12-18"
 };
